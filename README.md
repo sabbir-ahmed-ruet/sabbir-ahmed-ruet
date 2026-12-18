@@ -1,0 +1,29 @@
+[![Portfolio: a 3D map of Bangladesh beside a portrait of Sabbir Ahmed](preview.jpg)](https://sabbir-ahmed-ruet.github.io)
+
+# Sabbir Ahmed
+
+I study urban and regional planning at Rajshahi University of Engineering & Technology (RUET), Bangladesh. I use GIS and satellite data to research urban heat, floods and green infrastructure.
+
+**[Portfolio](https://sabbir-ahmed-ruet.github.io)** · [ResearchGate](https://www.researchgate.net/profile/Sabbir-Ahmed-141) · [Email](mailto:sabbir050ahmed09@gmail.com)
+
+## Published research
+
+| Project | What it looks at |
+|---|---|
+| [Thirty years of surface heat in Dhaka](https://github.com/sabbir-ahmed-ruet/dhaka-urban-heat-1995-2025) | How surface temperature and ecological quality changed from 1995 to 2025 |
+| [Thermal discomfort in five cities](https://github.com/sabbir-ahmed-ruet/bangladesh-cities-thermal-discomfort) | Heat stress and vegetation in Dhaka, Chattogram, Rajshahi, Sylhet and Mymensingh |
+
+Both papers are from ICSD 2026, Dhaka. Three more are under review: see [research in progress](https://github.com/sabbir-ahmed-ruet/research-in-progress).
+
+## Tools
+
+- **GIS and remote sensing:** ArcGIS Pro, QGIS, Google Earth Engine, Google Earth Pro
+- **Programming:** Python (Pandas, NumPy, Geemap, GeoPandas, Rasterio, Scikit-learn, Matplotlib), JavaScript
+- **Analysis:** SPSS, Atlas.ti
+- **Design:** AutoCAD, SketchUp, D5 Render
+
+## Experience
+
+- **Field Enumerator, PlanTED** (Aug–Sep 2026): baseline study for GIZ on climate-resilient urban development
+- **GIS Intern, Vista Consultants BD** (Jul 2025–Apr 2026): drone imagery processing for master plans in four districts
+- **Research & Workshop Secretary, RUET GIS Club** (since Jul 2026)
